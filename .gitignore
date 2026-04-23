@@ -1,0 +1,10 @@
+# Скомпилированные классы и папка сборки Maven
+target/
+*.class
+
+# Настройки IntelliJ IDEA
+.idea/
+*.iml
+
+# Системные файлы Linux/macOS
+.DS_Store
